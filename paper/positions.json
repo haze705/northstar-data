@@ -2,25 +2,6 @@
   "schema": 1,
   "positions": [
     {
-      "id": "crypto-ALGO-20261126181508",
-      "book": "crypto",
-      "symbol": "ALGO",
-      "venue": "USDC",
-      "fx": 1.0,
-      "openedAt": "2026-11-26T18:15:08.794686-07:00",
-      "entry": 0.0818,
-      "qty": 11590.345919,
-      "qty0": 11590.345919,
-      "stop": 0.077884,
-      "initStop": 0.077884,
-      "mark": 0.07861,
-      "rNow": -0.81,
-      "halfTaken": false,
-      "score": 11,
-      "why": "action/PRIME",
-      "target": 0.08774
-    },
-    {
       "id": "scalp-SYRE-20261127101205",
       "book": "scalp",
       "symbol": "SYRE",
@@ -40,5 +21,5 @@
       "target": 105.78
     }
   ],
-  "updatedAt": "2026-11-28T06:26:04.894993-07:00"
+  "updatedAt": "2026-11-29T06:30:23.855917-07:00"
 }
