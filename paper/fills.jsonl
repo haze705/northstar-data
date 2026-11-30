@@ -338,3 +338,5 @@
 {"ts": "2026-11-27T10:39:25.812844-07:00", "book": "scalp", "symbol": "HG", "side": "sell", "qty": 1, "px": 38.85, "reason": "+2R take half", "r": 3.0, "id": "scalp-HG-20261127101205"}
 {"ts": "2026-11-27T15:42:55.031009-07:00", "book": "scalp", "symbol": "HG", "side": "sell", "qty": 1, "px": 38.76, "reason": "stop", "r": 2.0, "id": "scalp-HG-20261127101205"}
 {"ts": "2026-11-28T09:42:28.246045-07:00", "book": "crypto", "symbol": "ALGO", "side": "sell", "qty": 11590.345919, "px": 0.077884, "reason": "stop", "r": -1.0, "id": "crypto-ALGO-20261126181508"}
+{"ts": "2026-11-29T08:13:45.873056-07:00", "book": "crypto", "symbol": "LINK", "side": "buy", "qty": 167.819033, "px": 9.257, "reason": "action/PRIME", "r": 0.0, "id": "crypto-LINK-20261129081345"}
+{"ts": "2026-11-29T08:13:45.873056-07:00", "book": "crypto", "symbol": "STX", "side": "buy", "qty": 5919.79236, "px": 0.2634, "reason": "action/PRIME", "r": 0.0, "id": "crypto-STX-20261129081345"}
