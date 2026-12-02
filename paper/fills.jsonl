@@ -357,3 +357,15 @@
 {"ts": "2026-11-30T13:43:59.457359-07:00", "book": "scalp", "symbol": "SONY", "side": "sell", "qty": 1, "px": 27.88, "reason": "stop", "r": -1.0, "id": "scalp-SONY-20261130121342"}
 {"ts": "2026-11-30T15:23:13.787361-07:00", "book": "scalp", "symbol": "LTH", "side": "sell", "qty": 85, "px": 48.74, "reason": "stop", "r": 19.5, "id": "scalp-LTH-20261130121342"}
 {"ts": "2026-11-30T19:47:23.877103-07:00", "book": "crypto", "symbol": "W", "side": "buy", "qty": 116570.097161, "px": 0.009134, "reason": "action/PRIME", "r": 0.0, "id": "crypto-W-20261130194723"}
+{"ts": "2026-12-01T10:34:39.425325-07:00", "book": "scalp", "symbol": "SPOT", "side": "buy", "qty": 13, "px": 627.7, "reason": "action/PRIME", "r": 0.0, "id": "scalp-SPOT-20261201103439"}
+{"ts": "2026-12-01T10:34:39.425325-07:00", "book": "scalp", "symbol": "DAL", "side": "buy", "qty": 1, "px": 83.0, "reason": "action/PRIME", "r": 0.0, "id": "scalp-DAL-20261201103439"}
+{"ts": "2026-12-01T10:39:44.925421-07:00", "book": "scalp", "symbol": "SPOT", "side": "sell", "qty": 13, "px": 627.22, "reason": "stop", "r": -1.0, "id": "scalp-SPOT-20261201103439"}
+{"ts": "2026-12-01T10:39:44.925421-07:00", "book": "scalp", "symbol": "LNG", "side": "buy", "qty": 25, "px": 321.43, "reason": "action/PRIME", "r": 0.0, "id": "scalp-LNG-20261201103944"}
+{"ts": "2026-12-01T11:13:09.642985-07:00", "book": "scalp", "symbol": "DAL", "side": "sell", "qty": 1, "px": 82.92, "reason": "stop", "r": -1.0, "id": "scalp-DAL-20261201103439"}
+{"ts": "2026-12-01T11:13:09.642985-07:00", "book": "scalp", "symbol": "BB", "side": "buy", "qty": 21, "px": 9.72, "reason": "action/PRIME", "r": 0.0, "id": "scalp-BB-20261201111309"}
+{"ts": "2026-12-01T11:47:04.336577-07:00", "book": "scalp", "symbol": "LNG", "side": "sell", "qty": 25, "px": 321.19, "reason": "stop", "r": -1.0, "id": "scalp-LNG-20261201103944"}
+{"ts": "2026-12-01T14:10:11.340464-07:00", "book": "scalp", "symbol": "BB", "side": "sell", "qty": 10, "px": 9.93, "reason": "+2R take half", "r": 7.0, "id": "scalp-BB-20261201111309"}
+{"ts": "2026-12-01T16:16:30.132922-07:00", "book": "crypto", "symbol": "LINK", "side": "sell", "qty": 167.819033, "px": 8.99198, "reason": "stop", "r": -1.0, "id": "crypto-LINK-20261129081345"}
+{"ts": "2026-12-01T21:39:11.420157-07:00", "book": "crypto", "symbol": "XRP", "side": "buy", "qty": 3474.891866230615, "px": 0.9479, "reason": "action/PRIME", "r": 0.0, "id": "crypto-XRP-20261201213911"}
+{"ts": "2026-12-02T03:41:05.157646-07:00", "book": "crypto", "symbol": "XRP", "side": "sell", "qty": 3474.891866230615, "px": 0.93812, "reason": "stop", "r": -1.0, "id": "crypto-XRP-20261201213911"}
+{"ts": "2026-12-02T05:09:41.181860-07:00", "book": "crypto", "symbol": "SOL", "side": "buy", "qty": 44.932736044107514, "px": 72.55, "reason": "action/PRIME", "r": 0.0, "id": "crypto-SOL-20261202050941"}
