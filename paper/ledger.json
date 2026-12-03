@@ -17,7 +17,7 @@
       "rLog": [],
       "source": {
         "path": "/workspace/northstar-data/data/screen-data.js",
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "gate": "CLOSED"
       },
       "windowR": 0
@@ -25,16 +25,16 @@
     "scalp": {
       "currency": "CAD",
       "capital": 10000.0,
-      "cash": 11139.64,
-      "equity": 11291.09,
-      "realized": 1286.08,
-      "unrealized": 4.97,
+      "cash": 5388.49,
+      "equity": 11322.78,
+      "realized": 1305.89,
+      "unrealized": 16.85,
       "status": "active",
       "killSwitch": false,
       "rLog": [],
       "source": {
         "path": "/workspace/northstar-data/data/scalp-data.js",
-        "asOf": "2026-12-01 15:55 ET / 13:55 Whitehorse",
+        "asOf": "2026-12-02 15:55 ET / 13:55 Whitehorse",
         "gate": "CLOSED"
       },
       "windowR": 0
@@ -42,29 +42,29 @@
     "crypto": {
       "currency": "USDC",
       "capital": 5000.0,
-      "cash": 0.0,
-      "equity": 4293.85,
-      "realized": -675.38,
-      "unrealized": -30.77,
+      "cash": 4242.53,
+      "equity": 4242.53,
+      "realized": -757.47,
+      "unrealized": 0,
       "status": "active",
       "killSwitch": false,
       "rLog": [
         {
-          "ts": "2026-12-01T16:16:30.132922-07:00",
+          "ts": "2026-12-02T15:19:46.368633-07:00",
           "r": -1.0
         },
         {
-          "ts": "2026-12-02T03:41:05.157646-07:00",
+          "ts": "2026-12-02T23:10:51.004381-07:00",
           "r": -1.0
         }
       ],
       "source": {
         "path": "/workspace/northstar-data/data/crypto-data.js",
-        "asOf": "2026-12-02 13:28 UTC / 06:28 Whitehorse",
+        "asOf": "2026-12-03 12:56 UTC / 05:56 Whitehorse",
         "gate": "CAUTION"
       },
       "windowR": -2.0
     }
   },
-  "updatedAt": "2026-12-02T06:33:30.617733-07:00"
+  "updatedAt": "2026-12-03T06:33:15.239208-07:00"
 }

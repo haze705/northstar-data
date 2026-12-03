@@ -369,3 +369,10 @@
 {"ts": "2026-12-01T21:39:11.420157-07:00", "book": "crypto", "symbol": "XRP", "side": "buy", "qty": 3474.891866230615, "px": 0.9479, "reason": "action/PRIME", "r": 0.0, "id": "crypto-XRP-20261201213911"}
 {"ts": "2026-12-02T03:41:05.157646-07:00", "book": "crypto", "symbol": "XRP", "side": "sell", "qty": 3474.891866230615, "px": 0.93812, "reason": "stop", "r": -1.0, "id": "crypto-XRP-20261201213911"}
 {"ts": "2026-12-02T05:09:41.181860-07:00", "book": "crypto", "symbol": "SOL", "side": "buy", "qty": 44.932736044107514, "px": 72.55, "reason": "action/PRIME", "r": 0.0, "id": "crypto-SOL-20261202050941"}
+{"ts": "2026-12-02T08:43:50.161686-07:00", "book": "scalp", "symbol": "BB", "side": "sell", "qty": 11, "px": 10.02, "reason": "stop", "r": 10.0, "id": "scalp-BB-20261201111309"}
+{"ts": "2026-12-02T10:18:52.330884-07:00", "book": "scalp", "symbol": "V", "side": "buy", "qty": 19, "px": 431.93, "reason": "action/PRIME", "r": 0.0, "id": "scalp-V-20261202101852"}
+{"ts": "2026-12-02T10:18:52.330884-07:00", "book": "scalp", "symbol": "FA", "side": "buy", "qty": 1, "px": 22.32, "reason": "action/PRIME", "r": 0.0, "id": "scalp-FA-20261202101852"}
+{"ts": "2026-12-02T12:46:30.082899-07:00", "book": "scalp", "symbol": "V", "side": "sell", "qty": 9, "px": 433.14, "reason": "+2R take half", "r": 3.9, "id": "scalp-V-20261202101852"}
+{"ts": "2026-12-02T13:18:22.292928-07:00", "book": "scalp", "symbol": "FA", "side": "sell", "qty": 1, "px": 22.59, "reason": "stop", "r": 27.0, "id": "scalp-FA-20261202101852"}
+{"ts": "2026-12-02T15:19:46.368633-07:00", "book": "crypto", "symbol": "SOL", "side": "sell", "qty": 44.932736044107514, "px": 71.7063, "reason": "stop", "r": -1.0, "id": "crypto-SOL-20261202050941"}
+{"ts": "2026-12-02T23:10:51.004381-07:00", "book": "crypto", "symbol": "W", "side": "sell", "qty": 116570.097161, "px": 0.008755, "reason": "stop", "r": -1.0, "id": "crypto-W-20261130194723"}
