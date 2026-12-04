@@ -2,24 +2,24 @@
   "schema": 1,
   "positions": [
     {
-      "id": "scalp-V-20261202101852",
+      "id": "scalp-ADP-20261203123816",
       "book": "scalp",
-      "symbol": "V",
+      "symbol": "ADP",
       "venue": "USD",
       "fx": 1.37,
-      "openedAt": "2026-12-02T10:18:52.330884-07:00",
-      "entry": 431.93,
-      "qty": 10,
-      "qty0": 19,
-      "stop": 433.03,
-      "initStop": 431.62,
-      "mark": 433.16,
-      "rNow": 3.97,
+      "openedAt": "2026-12-03T12:38:16.651261-07:00",
+      "entry": 313.36,
+      "qty": 13,
+      "qty0": 26,
+      "stop": 315.21,
+      "initStop": 313.35,
+      "mark": 315.22,
+      "rNow": 186.0,
       "halfTaken": true,
       "score": 100,
       "why": "action/PRIME",
-      "target": 432.77
+      "target": 313.73
     }
   ],
-  "updatedAt": "2026-12-03T06:33:15.239208-07:00"
+  "updatedAt": "2026-12-04T06:33:18.475539-07:00"
 }
