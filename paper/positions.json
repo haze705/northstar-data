@@ -1,25 +1,5 @@
 {
   "schema": 1,
-  "positions": [
-    {
-      "id": "scalp-ADP-20261203123816",
-      "book": "scalp",
-      "symbol": "ADP",
-      "venue": "USD",
-      "fx": 1.37,
-      "openedAt": "2026-12-03T12:38:16.651261-07:00",
-      "entry": 313.36,
-      "qty": 13,
-      "qty0": 26,
-      "stop": 315.21,
-      "initStop": 313.35,
-      "mark": 315.22,
-      "rNow": 186.0,
-      "halfTaken": true,
-      "score": 100,
-      "why": "action/PRIME",
-      "target": 313.73
-    }
-  ],
-  "updatedAt": "2026-12-04T06:33:18.475539-07:00"
+  "positions": [],
+  "updatedAt": "2026-12-05T06:31:01.459017-07:00"
 }
