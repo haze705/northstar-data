@@ -1,5 +1,25 @@
 {
   "schema": 1,
-  "positions": [],
-  "updatedAt": "2026-12-06T06:27:11.811606-07:00"
+  "positions": [
+    {
+      "id": "crypto-PAXG-20261206234610",
+      "book": "crypto",
+      "symbol": "PAXG",
+      "venue": "USDC",
+      "fx": 1.0,
+      "openedAt": "2026-12-06T23:46:10.395887-07:00",
+      "entry": 3740.03,
+      "qty": 1.134357211038414,
+      "qty0": 1.134357211038414,
+      "stop": 3715.1548,
+      "initStop": 3715.1548,
+      "mark": 3726.76,
+      "rNow": -0.53,
+      "halfTaken": false,
+      "score": 11,
+      "why": "action/PRIME",
+      "target": 3800.0
+    }
+  ],
+  "updatedAt": "2026-12-07T06:28:24.120622-07:00"
 }
