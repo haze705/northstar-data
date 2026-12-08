@@ -403,3 +403,9 @@
 {"ts": "2026-12-04T13:44:20.462264-07:00", "book": "scalp", "symbol": "PK", "side": "sell", "qty": 369, "px": 17.23, "reason": "stop", "r": 0.0, "id": "scalp-PK-20261204124244"}
 {"ts": "2026-12-04T15:42:28.526202-07:00", "book": "scalp", "symbol": "MRNA", "side": "sell", "qty": 8, "px": 256.81, "reason": "stop", "r": 1.22, "id": "scalp-MRNA-20261204110605"}
 {"ts": "2026-12-06T23:46:10.395887-07:00", "book": "crypto", "symbol": "PAXG", "side": "buy", "qty": 1.134357211038414, "px": 3740.03, "reason": "action/PRIME", "r": 0.0, "id": "crypto-PAXG-20261206234610"}
+{"ts": "2026-12-07T10:17:29.099062-07:00", "book": "scalp", "symbol": "RSKD", "side": "buy", "qty": 796, "px": 10.58, "reason": "action/PRIME", "r": 0.0, "id": "scalp-RSKD-20261207101729"}
+{"ts": "2026-12-07T10:42:19.188034-07:00", "book": "scalp", "symbol": "RSKD", "side": "sell", "qty": 796, "px": 10.57, "reason": "stop", "r": -1.0, "id": "scalp-RSKD-20261207101729"}
+{"ts": "2026-12-07T10:42:19.188034-07:00", "book": "scalp", "symbol": "CYRX", "side": "buy", "qty": 430, "px": 19.54, "reason": "action/PRIME", "r": 0.0, "id": "scalp-CYRX-20261207104219"}
+{"ts": "2026-12-07T10:42:19.188034-07:00", "book": "scalp", "symbol": "PLX", "side": "buy", "qty": 5, "px": 3.35, "reason": "action/PRIME", "r": 0.0, "id": "scalp-PLX-20261207104219"}
+{"ts": "2026-12-07T11:14:21.880836-07:00", "book": "scalp", "symbol": "CYRX", "side": "sell", "qty": 430, "px": 19.49, "reason": "stop", "r": -1.0, "id": "scalp-CYRX-20261207104219"}
+{"ts": "2026-12-07T11:14:21.880836-07:00", "book": "scalp", "symbol": "PLX", "side": "sell", "qty": 5, "px": 3.33, "reason": "stop", "r": -1.0, "id": "scalp-PLX-20261207104219"}
