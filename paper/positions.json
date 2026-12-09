@@ -2,24 +2,43 @@
   "schema": 1,
   "positions": [
     {
-      "id": "crypto-PAXG-20261206234610",
+      "id": "crypto-XLM-20261208191117",
       "book": "crypto",
-      "symbol": "PAXG",
+      "symbol": "XLM",
       "venue": "USDC",
       "fx": 1.0,
-      "openedAt": "2026-12-06T23:46:10.395887-07:00",
-      "entry": 3740.03,
-      "qty": 1.134357211038414,
-      "qty0": 1.134357211038414,
-      "stop": 3740.03,
-      "initStop": 3715.1548,
-      "mark": 3749.97,
-      "rNow": 0.4,
+      "openedAt": "2026-12-08T19:11:17.258965-07:00",
+      "entry": 0.122073,
+      "qty": 19327.691918,
+      "qty0": 19327.691918,
+      "stop": 0.119889,
+      "initStop": 0.119889,
+      "mark": 0.123448,
+      "rNow": 0.63,
       "halfTaken": false,
       "score": 11,
       "why": "action/PRIME",
-      "target": 3800.0
+      "target": 0.126209
+    },
+    {
+      "id": "crypto-MAGIC-20261208221221",
+      "book": "crypto",
+      "symbol": "MAGIC",
+      "venue": "USDC",
+      "fx": 1.0,
+      "openedAt": "2026-12-08T22:12:21.454243-07:00",
+      "entry": 0.0738,
+      "qty": 22028.204981,
+      "qty0": 22028.204981,
+      "stop": 0.071897,
+      "initStop": 0.071897,
+      "mark": 0.07223,
+      "rNow": -0.83,
+      "halfTaken": false,
+      "score": 11,
+      "why": "action/PRIME",
+      "target": 0.0774
     }
   ],
-  "updatedAt": "2026-12-08T06:26:36.841468-07:00"
+  "updatedAt": "2026-12-09T06:25:48.942298-07:00"
 }
