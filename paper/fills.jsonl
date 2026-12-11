@@ -438,3 +438,12 @@
 {"ts": "2026-12-10T03:09:21.160822-07:00", "book": "crypto", "symbol": "XAN", "side": "sell", "qty": 140237.621464, "px": 0.0091, "reason": "stop", "r": 0.0, "id": "crypto-XAN-20261209120907"}
 {"ts": "2026-12-10T06:30:34.499911-07:00", "book": "crypto", "symbol": "PROS", "side": "buy", "qty": 2557.47983, "px": 0.6232, "reason": "action/PRIME", "r": 0.0, "id": "crypto-PROS-20261210063034"}
 {"ts": "2026-12-10T06:30:34.499911-07:00", "book": "crypto", "symbol": "SENT", "side": "buy", "qty": 35341.106383, "px": 0.02376, "reason": "action/PRIME", "r": 0.0, "id": "crypto-SENT-20261210063034"}
+{"ts": "2026-12-10T10:06:31.165410-07:00", "book": "crypto", "symbol": "PROS", "side": "sell", "qty": 2557.47983, "px": 0.606963, "reason": "stop", "r": -1.0, "id": "crypto-PROS-20261210063034"}
+{"ts": "2026-12-10T10:41:30.875923-07:00", "book": "scalp", "symbol": "BB", "side": "buy", "qty": 779, "px": 10.72, "reason": "action/PRIME", "r": 0.0, "id": "scalp-BB-20261210104130"}
+{"ts": "2026-12-10T11:09:43.529882-07:00", "book": "scalp", "symbol": "BB", "side": "sell", "qty": 779, "px": 10.7, "reason": "stop", "r": -1.0, "id": "scalp-BB-20261210104130"}
+{"ts": "2026-12-10T11:09:43.529882-07:00", "book": "scalp", "symbol": "OSPN", "side": "buy", "qty": 329, "px": 25.32, "reason": "action/PRIME", "r": 0.0, "id": "scalp-OSPN-20261210110943"}
+{"ts": "2026-12-10T11:09:43.529882-07:00", "book": "scalp", "symbol": "IRWD", "side": "buy", "qty": 2, "px": 5.79, "reason": "action/PRIME", "r": 0.0, "id": "scalp-IRWD-20261210110943"}
+{"ts": "2026-12-10T11:37:29.792385-07:00", "book": "scalp", "symbol": "OSPN", "side": "sell", "qty": 329, "px": 25.28, "reason": "stop", "r": -1.0, "id": "scalp-OSPN-20261210110943"}
+{"ts": "2026-12-10T11:37:29.792385-07:00", "book": "scalp", "symbol": "MGNI", "side": "buy", "qty": 266, "px": 31.21, "reason": "action/PRIME", "r": 0.0, "id": "scalp-MGNI-20261210113729"}
+{"ts": "2026-12-10T12:35:20.740383-07:00", "book": "scalp", "symbol": "MGNI", "side": "sell", "qty": 266, "px": 31.16, "reason": "stop", "r": -1.0, "id": "scalp-MGNI-20261210113729"}
+{"ts": "2026-12-10T13:18:27.642867-07:00", "book": "scalp", "symbol": "IRWD", "side": "sell", "qty": 2, "px": 5.77, "reason": "stop", "r": -1.0, "id": "scalp-IRWD-20261210110943"}
