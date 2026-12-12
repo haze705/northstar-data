@@ -447,3 +447,22 @@
 {"ts": "2026-12-10T11:37:29.792385-07:00", "book": "scalp", "symbol": "MGNI", "side": "buy", "qty": 266, "px": 31.21, "reason": "action/PRIME", "r": 0.0, "id": "scalp-MGNI-20261210113729"}
 {"ts": "2026-12-10T12:35:20.740383-07:00", "book": "scalp", "symbol": "MGNI", "side": "sell", "qty": 266, "px": 31.16, "reason": "stop", "r": -1.0, "id": "scalp-MGNI-20261210113729"}
 {"ts": "2026-12-10T13:18:27.642867-07:00", "book": "scalp", "symbol": "IRWD", "side": "sell", "qty": 2, "px": 5.77, "reason": "stop", "r": -1.0, "id": "scalp-IRWD-20261210110943"}
+{"ts": "2026-12-11T10:17:54.562290-07:00", "book": "scalp", "symbol": "SIRI", "side": "buy", "qty": 254, "px": 32.74, "reason": "action/PRIME", "r": 0.0, "id": "scalp-SIRI-20261211101754"}
+{"ts": "2026-12-11T11:13:09.426242-07:00", "book": "scalp", "symbol": "SIRI", "side": "sell", "qty": 127, "px": 32.92, "reason": "+2R take half", "r": 3.6, "id": "scalp-SIRI-20261211101754"}
+{"ts": "2026-12-11T11:13:09.426242-07:00", "book": "scalp", "symbol": "USFD", "side": "buy", "qty": 36, "px": 114.06, "reason": "action/PRIME", "r": 0.0, "id": "scalp-USFD-20261211111309"}
+{"ts": "2026-12-11T11:13:09.426242-07:00", "book": "crypto", "symbol": "SENT", "side": "sell", "qty": 17670.5531915, "px": 0.02624, "reason": "+2R take half", "r": 2.11, "id": "crypto-SENT-20261210063034"}
+{"ts": "2026-12-11T11:39:23.979318-07:00", "book": "scalp", "symbol": "SIRI", "side": "sell", "qty": 127, "px": 32.87, "reason": "stop", "r": 2.6, "id": "scalp-SIRI-20261211101754"}
+{"ts": "2026-12-11T11:39:23.979318-07:00", "book": "scalp", "symbol": "USFD", "side": "sell", "qty": 36, "px": 114.0, "reason": "stop", "r": -1.0, "id": "scalp-USFD-20261211111309"}
+{"ts": "2026-12-11T11:39:23.979318-07:00", "book": "scalp", "symbol": "PFGC", "side": "buy", "qty": 72, "px": 114.49, "reason": "action/PRIME", "r": 0.0, "id": "scalp-PFGC-20261211113923"}
+{"ts": "2026-12-11T11:39:23.979318-07:00", "book": "scalp", "symbol": "AXTA", "side": "buy", "qty": 2, "px": 38.62, "reason": "action/PRIME", "r": 0.0, "id": "scalp-AXTA-20261211113923"}
+{"ts": "2026-12-11T12:16:49.939078-07:00", "book": "scalp", "symbol": "AXTA", "side": "sell", "qty": 2, "px": 38.59, "reason": "stop", "r": -1.0, "id": "scalp-AXTA-20261211113923"}
+{"ts": "2026-12-11T12:16:49.939078-07:00", "book": "scalp", "symbol": "PGNY", "side": "buy", "qty": 3, "px": 36.71, "reason": "action/PRIME", "r": 0.0, "id": "scalp-PGNY-20261211121649"}
+{"ts": "2026-12-11T12:48:44.832431-07:00", "book": "scalp", "symbol": "PFGC", "side": "sell", "qty": 72, "px": 114.37, "reason": "stop", "r": -1.0, "id": "scalp-PFGC-20261211113923"}
+{"ts": "2026-12-11T12:48:44.832431-07:00", "book": "scalp", "symbol": "ITT", "side": "buy", "qty": 36, "px": 226.03, "reason": "action/PRIME", "r": 0.0, "id": "scalp-ITT-20261211124844"}
+{"ts": "2026-12-11T13:17:55.728093-07:00", "book": "scalp", "symbol": "PGNY", "side": "sell", "qty": 3, "px": 36.71, "reason": "stop", "r": 0.0, "id": "scalp-PGNY-20261211121649"}
+{"ts": "2026-12-11T13:17:55.728093-07:00", "book": "scalp", "symbol": "ITT", "side": "sell", "qty": 36, "px": 225.79, "reason": "stop", "r": -1.0, "id": "scalp-ITT-20261211124844"}
+{"ts": "2026-12-11T18:47:32.996860-07:00", "book": "crypto", "symbol": "REZ", "side": "buy", "qty": 1498687.906267555, "px": 0.0024922, "reason": "action/PRIME", "r": 0.0, "id": "crypto-REZ-20261211184732"}
+{"ts": "2026-12-12T00:11:38.236313-07:00", "book": "crypto", "symbol": "REZ", "side": "sell", "qty": 1498687.906267555, "px": 0.0024922, "reason": "stop", "r": 0.0, "id": "crypto-REZ-20261211184732"}
+{"ts": "2026-12-12T00:11:38.236313-07:00", "book": "crypto", "symbol": "SIGN", "side": "buy", "qty": 291404.960993, "px": 0.009072, "reason": "action/PRIME", "r": 0.0, "id": "crypto-SIGN-20261212001138"}
+{"ts": "2026-12-12T04:47:06.855647-07:00", "book": "crypto", "symbol": "SENT", "side": "sell", "qty": 17670.5531915, "px": 0.0251, "reason": "stop", "r": 1.14, "id": "crypto-SENT-20261210063034"}
+{"ts": "2026-12-12T04:47:06.855647-07:00", "book": "crypto", "symbol": "XLM", "side": "buy", "qty": 12464.216628148879, "px": 0.123147, "reason": "action/PRIME", "r": 0.0, "id": "crypto-XLM-20261212044706"}

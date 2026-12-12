@@ -2,24 +2,43 @@
   "schema": 1,
   "positions": [
     {
-      "id": "crypto-SENT-20261210063034",
+      "id": "crypto-SIGN-20261212001138",
       "book": "crypto",
-      "symbol": "SENT",
+      "symbol": "SIGN",
       "venue": "USDC",
       "fx": 1.0,
-      "openedAt": "2026-12-10T06:30:34.499911-07:00",
-      "entry": 0.02376,
-      "qty": 35341.106383,
-      "qty0": 35341.106383,
-      "stop": 0.02376,
-      "initStop": 0.022585,
-      "mark": 0.0248,
-      "rNow": 0.89,
+      "openedAt": "2026-12-12T00:11:38.236313-07:00",
+      "entry": 0.009072,
+      "qty": 291404.960993,
+      "qty0": 291404.960993,
+      "stop": 0.008928,
+      "initStop": 0.008928,
+      "mark": 0.009041,
+      "rNow": -0.22,
       "halfTaken": false,
       "score": 11,
       "why": "action/PRIME",
-      "target": 0.02557
+      "target": 0.009561
+    },
+    {
+      "id": "crypto-XLM-20261212044706",
+      "book": "crypto",
+      "symbol": "XLM",
+      "venue": "USDC",
+      "fx": 1.0,
+      "openedAt": "2026-12-12T04:47:06.855647-07:00",
+      "entry": 0.123147,
+      "qty": 12464.216628148879,
+      "qty0": 12464.216628148879,
+      "stop": 0.121091,
+      "initStop": 0.121091,
+      "mark": 0.124517,
+      "rNow": 0.67,
+      "halfTaken": false,
+      "score": 11,
+      "why": "action/PRIME",
+      "target": 0.12642
     }
   ],
-  "updatedAt": "2026-12-11T06:28:22.952190-07:00"
+  "updatedAt": "2026-12-12T06:29:39.899224-07:00"
 }
