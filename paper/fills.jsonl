@@ -466,3 +466,5 @@
 {"ts": "2026-12-12T00:11:38.236313-07:00", "book": "crypto", "symbol": "SIGN", "side": "buy", "qty": 291404.960993, "px": 0.009072, "reason": "action/PRIME", "r": 0.0, "id": "crypto-SIGN-20261212001138"}
 {"ts": "2026-12-12T04:47:06.855647-07:00", "book": "crypto", "symbol": "SENT", "side": "sell", "qty": 17670.5531915, "px": 0.0251, "reason": "stop", "r": 1.14, "id": "crypto-SENT-20261210063034"}
 {"ts": "2026-12-12T04:47:06.855647-07:00", "book": "crypto", "symbol": "XLM", "side": "buy", "qty": 12464.216628148879, "px": 0.123147, "reason": "action/PRIME", "r": 0.0, "id": "crypto-XLM-20261212044706"}
+{"ts": "2026-12-12T10:18:20.929544-07:00", "book": "crypto", "symbol": "SIGN", "side": "sell", "qty": 291404.960993, "px": 0.008928, "reason": "stop", "r": -1.0, "id": "crypto-SIGN-20261212001138"}
+{"ts": "2026-12-12T10:18:20.929544-07:00", "book": "crypto", "symbol": "DIA", "side": "buy", "qty": 12101.815385, "px": 0.10651, "reason": "action/PRIME", "r": 0.0, "id": "crypto-DIA-20261212101820"}
