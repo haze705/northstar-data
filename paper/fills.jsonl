@@ -472,3 +472,19 @@
 {"ts": "2026-12-13T09:15:22.308845-07:00", "book": "crypto", "symbol": "AAVE", "side": "buy", "qty": 31.65089346567356, "px": 89.97, "reason": "action/PRIME", "r": 0.0, "id": "crypto-AAVE-20261213091522"}
 {"ts": "2026-12-14T02:39:09.525157-07:00", "book": "crypto", "symbol": "AAVE", "side": "sell", "qty": 31.65089346567356, "px": 89.97, "reason": "stop", "r": 0.0, "id": "crypto-AAVE-20261213091522"}
 {"ts": "2026-12-14T04:14:06.628463-07:00", "book": "crypto", "symbol": "DIA", "side": "sell", "qty": 12101.815385, "px": 0.103086, "reason": "stop", "r": -1.0, "id": "crypto-DIA-20261212101820"}
+{"ts": "2026-12-14T10:11:42.002321-07:00", "book": "scalp", "symbol": "SLAB", "side": "buy", "qty": 37, "px": 225.15, "reason": "action/PRIME", "r": 0.0, "id": "scalp-SLAB-20261214101142"}
+{"ts": "2026-12-14T10:44:39.472742-07:00", "book": "scalp", "symbol": "SLAB", "side": "sell", "qty": 18, "px": 225.32, "reason": "+2R take half", "r": 5.67, "id": "scalp-SLAB-20261214101142"}
+{"ts": "2026-12-14T10:44:39.472742-07:00", "book": "scalp", "symbol": "LUXE", "side": "buy", "qty": 379, "px": 10.7, "reason": "action/PRIME", "r": 0.0, "id": "scalp-LUXE-20261214104439"}
+{"ts": "2026-12-14T11:16:40.063390-07:00", "book": "scalp", "symbol": "LUXE", "side": "sell", "qty": 379, "px": 10.66, "reason": "stop", "r": -1.0, "id": "scalp-LUXE-20261214104439"}
+{"ts": "2026-12-14T11:16:40.063390-07:00", "book": "scalp", "symbol": "CNK", "side": "buy", "qty": 99, "px": 40.6, "reason": "action/PRIME", "r": 0.0, "id": "scalp-CNK-20261214111640"}
+{"ts": "2026-12-14T12:07:51.754156-07:00", "book": "scalp", "symbol": "SLAB", "side": "sell", "qty": 19, "px": 225.3, "reason": "stop", "r": 5.0, "id": "scalp-SLAB-20261214101142"}
+{"ts": "2026-12-14T12:07:51.754156-07:00", "book": "scalp", "symbol": "MO", "side": "buy", "qty": 57, "px": 75.57, "reason": "action/PRIME", "r": 0.0, "id": "scalp-MO-20261214120751"}
+{"ts": "2026-12-14T12:07:51.754156-07:00", "book": "scalp", "symbol": "CNK", "side": "sell", "qty": 99, "px": 40.64, "reason": "rotate for BRZE", "r": 2.0, "id": "scalp-CNK-20261214111640"}
+{"ts": "2026-12-14T12:07:51.754156-07:00", "book": "scalp", "symbol": "BRZE", "side": "buy", "qty": 86, "px": 46.65, "reason": "action/PRIME", "r": 0.0, "id": "scalp-BRZE-20261214120751"}
+{"ts": "2026-12-14T12:12:03.397446-07:00", "book": "scalp", "symbol": "MO", "side": "sell", "qty": 57, "px": 75.51, "reason": "stop", "r": -1.0, "id": "scalp-MO-20261214120751"}
+{"ts": "2026-12-14T12:12:03.397446-07:00", "book": "scalp", "symbol": "THC", "side": "buy", "qty": 14, "px": 288.27, "reason": "action/PRIME", "r": 0.0, "id": "scalp-THC-20261214121203"}
+{"ts": "2026-12-14T12:42:36.069652-07:00", "book": "scalp", "symbol": "BRZE", "side": "sell", "qty": 86, "px": 46.65, "reason": "stop", "r": 0.0, "id": "scalp-BRZE-20261214120751"}
+{"ts": "2026-12-14T12:42:36.069652-07:00", "book": "scalp", "symbol": "THC", "side": "sell", "qty": 7, "px": 288.85, "reason": "+2R take half", "r": 3.41, "id": "scalp-THC-20261214121203"}
+{"ts": "2026-12-14T12:42:36.069652-07:00", "book": "scalp", "symbol": "KO", "side": "buy", "qty": 67, "px": 93.42, "reason": "action/PRIME", "r": 0.0, "id": "scalp-KO-20261214124236"}
+{"ts": "2026-12-14T13:14:54.244464-07:00", "book": "scalp", "symbol": "THC", "side": "sell", "qty": 7, "px": 288.68, "reason": "stop", "r": 2.41, "id": "scalp-THC-20261214121203"}
+{"ts": "2026-12-14T13:14:54.244464-07:00", "book": "scalp", "symbol": "KO", "side": "sell", "qty": 67, "px": 93.38, "reason": "stop", "r": -1.0, "id": "scalp-KO-20261214124236"}
