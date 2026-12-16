@@ -488,3 +488,11 @@
 {"ts": "2026-12-14T12:42:36.069652-07:00", "book": "scalp", "symbol": "KO", "side": "buy", "qty": 67, "px": 93.42, "reason": "action/PRIME", "r": 0.0, "id": "scalp-KO-20261214124236"}
 {"ts": "2026-12-14T13:14:54.244464-07:00", "book": "scalp", "symbol": "THC", "side": "sell", "qty": 7, "px": 288.68, "reason": "stop", "r": 2.41, "id": "scalp-THC-20261214121203"}
 {"ts": "2026-12-14T13:14:54.244464-07:00", "book": "scalp", "symbol": "KO", "side": "sell", "qty": 67, "px": 93.38, "reason": "stop", "r": -1.0, "id": "scalp-KO-20261214124236"}
+{"ts": "2026-12-15T10:17:09.536943-07:00", "book": "scalp", "symbol": "BOX", "side": "buy", "qty": 185, "px": 45.03, "reason": "action/PRIME", "r": 0.0, "id": "scalp-BOX-20261215101709"}
+{"ts": "2026-12-15T10:45:12.067563-07:00", "book": "scalp", "symbol": "BOX", "side": "sell", "qty": 185, "px": 45.02, "reason": "stop", "r": -1.0, "id": "scalp-BOX-20261215101709"}
+{"ts": "2026-12-15T10:45:12.067563-07:00", "book": "scalp", "symbol": "MGNI", "side": "buy", "qty": 272, "px": 30.6, "reason": "action/PRIME", "r": 0.0, "id": "scalp-MGNI-20261215104512"}
+{"ts": "2026-12-15T11:08:52.720638-07:00", "book": "scalp", "symbol": "MGNI", "side": "sell", "qty": 272, "px": 30.58, "reason": "stop", "r": -1.0, "id": "scalp-MGNI-20261215104512"}
+{"ts": "2026-12-15T11:08:52.720638-07:00", "book": "scalp", "symbol": "DUOL", "side": "buy", "qty": 50, "px": 163.41, "reason": "action/PRIME", "r": 0.0, "id": "scalp-DUOL-20261215110852"}
+{"ts": "2026-12-15T11:08:52.720638-07:00", "book": "scalp", "symbol": "AVPT", "side": "buy", "qty": 8, "px": 17.96, "reason": "action/PRIME", "r": 0.0, "id": "scalp-AVPT-20261215110852"}
+{"ts": "2026-12-15T11:39:53.560285-07:00", "book": "scalp", "symbol": "DUOL", "side": "sell", "qty": 50, "px": 163.0, "reason": "stop", "r": -1.0, "id": "scalp-DUOL-20261215110852"}
+{"ts": "2026-12-15T11:39:53.560285-07:00", "book": "scalp", "symbol": "AVPT", "side": "sell", "qty": 8, "px": 17.91, "reason": "stop", "r": -1.0, "id": "scalp-AVPT-20261215110852"}
