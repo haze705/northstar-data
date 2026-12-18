@@ -510,3 +510,16 @@
 {"ts": "2026-12-17T00:44:12.775893-07:00", "book": "crypto", "symbol": "LTC", "side": "buy", "qty": 73.225404, "px": 40.107, "reason": "action/PRIME", "r": 0.0, "id": "crypto-LTC-20261217004412"}
 {"ts": "2026-12-17T00:44:12.775893-07:00", "book": "crypto", "symbol": "SPK", "side": "buy", "qty": 84240.6343106909, "px": 0.01375, "reason": "action/PRIME", "r": 0.0, "id": "crypto-SPK-20261217004412"}
 {"ts": "2026-12-17T06:05:50.862978-07:00", "book": "crypto", "symbol": "LTC", "side": "sell", "qty": 36.612702, "px": 41.769, "reason": "+2R take half", "r": 2.97, "id": "crypto-LTC-20261217004412"}
+{"ts": "2026-12-17T06:35:31.937721-07:00", "book": "crypto", "symbol": "LTC", "side": "sell", "qty": 36.612702, "px": 41.2097, "reason": "stop", "r": 1.97, "id": "crypto-LTC-20261217004412"}
+{"ts": "2026-12-17T06:35:31.937721-07:00", "book": "crypto", "symbol": "PEARL", "side": "buy", "qty": 1505.231478, "px": 1.6171, "reason": "action/PRIME", "r": 0.0, "id": "crypto-PEARL-20261217063531"}
+{"ts": "2026-12-17T10:40:24.801431-07:00", "book": "scalp", "symbol": "EXEL", "side": "buy", "qty": 122, "px": 68.19, "reason": "action/PRIME", "r": 0.0, "id": "scalp-EXEL-20261217104024"}
+{"ts": "2026-12-17T10:40:24.801431-07:00", "book": "scalp", "symbol": "GDYN", "side": "buy", "qty": 3, "px": 14.58, "reason": "action/PRIME", "r": 0.0, "id": "scalp-GDYN-20261217104024"}
+{"ts": "2026-12-17T11:11:21.012118-07:00", "book": "scalp", "symbol": "EXEL", "side": "sell", "qty": 122, "px": 68.09, "reason": "stop", "r": -1.0, "id": "scalp-EXEL-20261217104024"}
+{"ts": "2026-12-17T11:11:21.012118-07:00", "book": "scalp", "symbol": "GDYN", "side": "sell", "qty": 3, "px": 14.56, "reason": "stop", "r": -1.0, "id": "scalp-GDYN-20261217104024"}
+{"ts": "2026-12-17T11:11:21.012118-07:00", "book": "scalp", "symbol": "MSI", "side": "buy", "qty": 15, "px": 550.36, "reason": "action/PRIME", "r": 0.0, "id": "scalp-MSI-20261217111121"}
+{"ts": "2026-12-17T11:11:21.012118-07:00", "book": "scalp", "symbol": "WEN", "side": "buy", "qty": 10, "px": 9.63, "reason": "action/PRIME", "r": 0.0, "id": "scalp-WEN-20261217111121"}
+{"ts": "2026-12-17T12:10:48.167884-07:00", "book": "scalp", "symbol": "WEN", "side": "sell", "qty": 10, "px": 9.62, "reason": "stop", "r": -1.0, "id": "scalp-WEN-20261217111121"}
+{"ts": "2026-12-17T12:14:05.705103-07:00", "book": "scalp", "symbol": "MSI", "side": "sell", "qty": 15, "px": 550.36, "reason": "stop", "r": 0.0, "id": "scalp-MSI-20261217111121"}
+{"ts": "2026-12-17T13:44:42.651790-07:00", "book": "crypto", "symbol": "PEARL", "side": "sell", "qty": 752.615739, "px": 1.6813, "reason": "+2R take half", "r": 2.29, "id": "crypto-PEARL-20261217063531"}
+{"ts": "2026-12-17T16:41:48.866543-07:00", "book": "crypto", "symbol": "PEARL", "side": "sell", "qty": 752.615739, "px": 1.6739, "reason": "stop", "r": 2.03, "id": "crypto-PEARL-20261217063531"}
+{"ts": "2026-12-17T17:44:52.594998-07:00", "book": "crypto", "symbol": "POWR", "side": "buy", "qty": 26596.325499, "px": 0.0411, "reason": "action/PRIME", "r": 0.0, "id": "crypto-POWR-20261217174452"}
