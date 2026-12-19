@@ -2,25 +2,6 @@
   "schema": 1,
   "positions": [
     {
-      "id": "crypto-SPK-20261217004412",
-      "book": "crypto",
-      "symbol": "SPK",
-      "venue": "USDC",
-      "fx": 1.0,
-      "openedAt": "2026-12-17T00:44:12.775893-07:00",
-      "entry": 0.01375,
-      "qty": 84240.6343106909,
-      "qty0": 84240.6343106909,
-      "stop": 0.01375,
-      "initStop": 0.013283,
-      "mark": 0.01412,
-      "rNow": 0.79,
-      "halfTaken": false,
-      "score": 11,
-      "why": "action/PRIME",
-      "target": 0.01447
-    },
-    {
       "id": "crypto-POWR-20261217174452",
       "book": "crypto",
       "symbol": "POWR",
@@ -32,13 +13,32 @@
       "qty0": 26596.325499,
       "stop": 0.0411,
       "initStop": 0.039468,
-      "mark": 0.0418,
-      "rNow": 0.43,
+      "mark": 0.0427,
+      "rNow": 0.98,
       "halfTaken": false,
       "score": 11,
       "why": "action/PRIME",
       "target": 0.0444
+    },
+    {
+      "id": "crypto-QNT-20261219054106",
+      "book": "crypto",
+      "symbol": "QNT",
+      "venue": "USDC",
+      "fx": 1.0,
+      "openedAt": "2026-12-19T05:41:06.651422-07:00",
+      "entry": 122.44,
+      "qty": 11.563024,
+      "qty0": 11.563024,
+      "stop": 118.636656,
+      "initStop": 118.636656,
+      "mark": 122.56,
+      "rNow": 0.03,
+      "halfTaken": false,
+      "score": 11,
+      "why": "action/PRIME",
+      "target": 132.87
     }
   ],
-  "updatedAt": "2026-12-18T06:29:32.485240-07:00"
+  "updatedAt": "2026-12-19T06:31:57.353997-07:00"
 }

@@ -523,3 +523,12 @@
 {"ts": "2026-12-17T13:44:42.651790-07:00", "book": "crypto", "symbol": "PEARL", "side": "sell", "qty": 752.615739, "px": 1.6813, "reason": "+2R take half", "r": 2.29, "id": "crypto-PEARL-20261217063531"}
 {"ts": "2026-12-17T16:41:48.866543-07:00", "book": "crypto", "symbol": "PEARL", "side": "sell", "qty": 752.615739, "px": 1.6739, "reason": "stop", "r": 2.03, "id": "crypto-PEARL-20261217063531"}
 {"ts": "2026-12-17T17:44:52.594998-07:00", "book": "crypto", "symbol": "POWR", "side": "buy", "qty": 26596.325499, "px": 0.0411, "reason": "action/PRIME", "r": 0.0, "id": "crypto-POWR-20261217174452"}
+{"ts": "2026-12-18T10:09:11.856268-07:00", "book": "scalp", "symbol": "IOT", "side": "buy", "qty": 188, "px": 44.35, "reason": "action/PRIME", "r": 0.0, "id": "scalp-IOT-20261218100911"}
+{"ts": "2026-12-18T10:38:43.512564-07:00", "book": "scalp", "symbol": "IOT", "side": "sell", "qty": 188, "px": 44.32, "reason": "stop", "r": -1.0, "id": "scalp-IOT-20261218100911"}
+{"ts": "2026-12-18T10:38:43.512564-07:00", "book": "scalp", "symbol": "ATEN", "side": "buy", "qty": 188, "px": 44.23, "reason": "action/PRIME", "r": 0.0, "id": "scalp-ATEN-20261218103843"}
+{"ts": "2026-12-18T10:38:43.512564-07:00", "book": "scalp", "symbol": "FTRE", "side": "buy", "qty": 1, "px": 22.27, "reason": "action/PRIME", "r": 0.0, "id": "scalp-FTRE-20261218103843"}
+{"ts": "2026-12-18T11:17:14.529734-07:00", "book": "scalp", "symbol": "ATEN", "side": "sell", "qty": 188, "px": 44.21, "reason": "stop", "r": -1.0, "id": "scalp-ATEN-20261218103843"}
+{"ts": "2026-12-18T11:17:14.529734-07:00", "book": "scalp", "symbol": "FTRE", "side": "sell", "qty": 1, "px": 22.25, "reason": "stop", "r": -1.0, "id": "scalp-FTRE-20261218103843"}
+{"ts": "2026-12-19T02:48:15.143496-07:00", "book": "crypto", "symbol": "SPK", "side": "sell", "qty": 42120.31715534545, "px": 0.01471, "reason": "+2R take half", "r": 2.06, "id": "crypto-SPK-20261217004412"}
+{"ts": "2026-12-19T05:41:06.651422-07:00", "book": "crypto", "symbol": "SPK", "side": "sell", "qty": 42120.31715534545, "px": 0.0144, "reason": "stop", "r": 1.39, "id": "crypto-SPK-20261217004412"}
+{"ts": "2026-12-19T05:41:06.651422-07:00", "book": "crypto", "symbol": "QNT", "side": "buy", "qty": 11.563024, "px": 122.44, "reason": "action/PRIME", "r": 0.0, "id": "crypto-QNT-20261219054106"}
