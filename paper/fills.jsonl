@@ -532,3 +532,5 @@
 {"ts": "2026-12-19T02:48:15.143496-07:00", "book": "crypto", "symbol": "SPK", "side": "sell", "qty": 42120.31715534545, "px": 0.01471, "reason": "+2R take half", "r": 2.06, "id": "crypto-SPK-20261217004412"}
 {"ts": "2026-12-19T05:41:06.651422-07:00", "book": "crypto", "symbol": "SPK", "side": "sell", "qty": 42120.31715534545, "px": 0.0144, "reason": "stop", "r": 1.39, "id": "crypto-SPK-20261217004412"}
 {"ts": "2026-12-19T05:41:06.651422-07:00", "book": "crypto", "symbol": "QNT", "side": "buy", "qty": 11.563024, "px": 122.44, "reason": "action/PRIME", "r": 0.0, "id": "crypto-QNT-20261219054106"}
+{"ts": "2026-12-19T20:48:31.661666-07:00", "book": "crypto", "symbol": "POWR", "side": "sell", "qty": 26596.325499, "px": 0.0411, "reason": "stop", "r": 0.0, "id": "crypto-POWR-20261217174452"}
+{"ts": "2026-12-19T20:48:31.661666-07:00", "book": "crypto", "symbol": "XRP", "side": "buy", "qty": 3766.1614068019217, "px": 0.7805, "reason": "action/PRIME", "r": 0.0, "id": "crypto-XRP-20261219204831"}
