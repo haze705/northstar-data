@@ -534,3 +534,10 @@
 {"ts": "2026-12-19T05:41:06.651422-07:00", "book": "crypto", "symbol": "QNT", "side": "buy", "qty": 11.563024, "px": 122.44, "reason": "action/PRIME", "r": 0.0, "id": "crypto-QNT-20261219054106"}
 {"ts": "2026-12-19T20:48:31.661666-07:00", "book": "crypto", "symbol": "POWR", "side": "sell", "qty": 26596.325499, "px": 0.0411, "reason": "stop", "r": 0.0, "id": "crypto-POWR-20261217174452"}
 {"ts": "2026-12-19T20:48:31.661666-07:00", "book": "crypto", "symbol": "XRP", "side": "buy", "qty": 3766.1614068019217, "px": 0.7805, "reason": "action/PRIME", "r": 0.0, "id": "crypto-XRP-20261219204831"}
+{"ts": "2026-12-20T06:45:57.434551-07:00", "book": "crypto", "symbol": "XRP", "side": "sell", "qty": 1883.0807034009608, "px": 0.7974, "reason": "+2R take half", "r": 2.71, "id": "crypto-XRP-20261219204831"}
+{"ts": "2026-12-20T07:45:34.090528-07:00", "book": "crypto", "symbol": "XRP", "side": "sell", "qty": 1883.0807034009608, "px": 0.7912, "reason": "stop", "r": 1.72, "id": "crypto-XRP-20261219204831"}
+{"ts": "2026-12-20T07:45:34.090528-07:00", "book": "crypto", "symbol": "ETH", "side": "buy", "qty": 1.9598162031779611, "px": 1526.4, "reason": "action/PRIME", "r": 0.0, "id": "crypto-ETH-20261220074534"}
+{"ts": "2026-12-20T15:47:40.151123-07:00", "book": "crypto", "symbol": "ETH", "side": "sell", "qty": 1.9598162031779611, "px": 1526.4, "reason": "stop", "r": 0.0, "id": "crypto-ETH-20261220074534"}
+{"ts": "2026-12-20T16:42:31.033410-07:00", "book": "crypto", "symbol": "ETH", "side": "buy", "qty": 1.823724, "px": 1535.48, "reason": "action/PRIME", "r": 0.0, "id": "crypto-ETH-20261220164231"}
+{"ts": "2026-12-20T20:15:24.765549-07:00", "book": "crypto", "symbol": "ETH", "side": "sell", "qty": 1.823724, "px": 1511.31132, "reason": "stop", "r": -1.0, "id": "crypto-ETH-20261220164231"}
+{"ts": "2026-12-21T03:48:54.819785-07:00", "book": "crypto", "symbol": "QNT", "side": "sell", "qty": 11.563024, "px": 118.636656, "reason": "stop", "r": -1.0, "id": "crypto-QNT-20261219054106"}

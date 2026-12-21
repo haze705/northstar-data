@@ -1,44 +1,5 @@
 {
   "schema": 1,
-  "positions": [
-    {
-      "id": "crypto-QNT-20261219054106",
-      "book": "crypto",
-      "symbol": "QNT",
-      "venue": "USDC",
-      "fx": 1.0,
-      "openedAt": "2026-12-19T05:41:06.651422-07:00",
-      "entry": 122.44,
-      "qty": 11.563024,
-      "qty0": 11.563024,
-      "stop": 118.636656,
-      "initStop": 118.636656,
-      "mark": 122.94,
-      "rNow": 0.13,
-      "halfTaken": false,
-      "score": 11,
-      "why": "action/PRIME",
-      "target": 132.87
-    },
-    {
-      "id": "crypto-XRP-20261219204831",
-      "book": "crypto",
-      "symbol": "XRP",
-      "venue": "USDC",
-      "fx": 1.0,
-      "openedAt": "2026-12-19T20:48:31.661666-07:00",
-      "entry": 0.7805,
-      "qty": 3766.1614068019217,
-      "qty0": 3766.1614068019217,
-      "stop": 0.774261,
-      "initStop": 0.774261,
-      "mark": 0.7841,
-      "rNow": 0.58,
-      "halfTaken": false,
-      "score": 11,
-      "why": "action/PRIME",
-      "target": 0.8022
-    }
-  ],
-  "updatedAt": "2026-12-20T06:30:57.611023-07:00"
+  "positions": [],
+  "updatedAt": "2026-12-21T06:25:10.465755-07:00"
 }
