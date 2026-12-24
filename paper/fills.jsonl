@@ -572,3 +572,19 @@
 {"ts": "2026-12-23T01:17:34.569646-07:00", "book": "crypto", "symbol": "ALLO", "side": "sell", "qty": 2825.2093145, "px": 0.1964, "reason": "+2R take half", "r": 2.25, "id": "crypto-ALLO-20261222134433"}
 {"ts": "2026-12-23T02:18:28.254639-07:00", "book": "crypto", "symbol": "ALLO", "side": "sell", "qty": 2825.2093145, "px": 0.1888, "reason": "stop", "r": 1.26, "id": "crypto-ALLO-20261222134433"}
 {"ts": "2026-12-23T02:18:28.254639-07:00", "book": "crypto", "symbol": "ALGO", "side": "buy", "qty": 12261.483975, "px": 0.10773, "reason": "action/PRIME", "r": 0.0, "id": "crypto-ALGO-20261223021828"}
+{"ts": "2026-12-23T07:34:13.503103-07:00", "book": "crypto", "symbol": "AWE", "side": "sell", "qty": 53126.445264, "px": 0.04201, "reason": "stop", "r": 0.0, "id": "crypto-AWE-20261222134433"}
+{"ts": "2026-12-23T07:34:13.503103-07:00", "book": "crypto", "symbol": "BTC", "side": "buy", "qty": 0.06585241946455023, "px": 46679.56, "reason": "action/PRIME", "r": 0.0, "id": "crypto-BTC-20261223073413"}
+{"ts": "2026-12-23T10:12:04.616318-07:00", "book": "scalp", "symbol": "TXN", "side": "buy", "qty": 20, "px": 289.9, "reason": "action/PRIME", "r": 0.0, "id": "scalp-TXN-20261223101204"}
+{"ts": "2026-12-23T10:45:34.522370-07:00", "book": "scalp", "symbol": "CAH", "side": "sell", "qty": 10, "px": 278.37, "reason": "stop", "r": 53.29, "id": "scalp-CAH-20261222123913"}
+{"ts": "2026-12-23T10:45:34.522370-07:00", "book": "scalp", "symbol": "TXN", "side": "sell", "qty": 10, "px": 291.24, "reason": "+2R take half", "r": 8.93, "id": "scalp-TXN-20261223101204"}
+{"ts": "2026-12-23T10:45:34.522370-07:00", "book": "scalp", "symbol": "EXPD", "side": "buy", "qty": 28, "px": 200.84, "reason": "action/PRIME", "r": 0.0, "id": "scalp-EXPD-20261223104534"}
+{"ts": "2026-12-23T11:17:51.336553-07:00", "book": "scalp", "symbol": "EXPD", "side": "sell", "qty": 28, "px": 200.79, "reason": "stop", "r": -1.0, "id": "scalp-EXPD-20261223104534"}
+{"ts": "2026-12-23T11:17:51.336553-07:00", "book": "scalp", "symbol": "NUE", "side": "buy", "qty": 20, "px": 273.32, "reason": "action/PRIME", "r": 0.0, "id": "scalp-NUE-20261223111751"}
+{"ts": "2026-12-23T11:49:02.538295-07:00", "book": "scalp", "symbol": "NUE", "side": "sell", "qty": 10, "px": 274.26, "reason": "+2R take half", "r": 2.35, "id": "scalp-NUE-20261223111751"}
+{"ts": "2026-12-23T12:43:17.158076-07:00", "book": "scalp", "symbol": "TXN", "side": "sell", "qty": 10, "px": 291.72, "reason": "stop", "r": 12.13, "id": "scalp-TXN-20261223101204"}
+{"ts": "2026-12-23T12:43:17.158076-07:00", "book": "scalp", "symbol": "NUE", "side": "sell", "qty": 10, "px": 274.11, "reason": "stop", "r": 1.98, "id": "scalp-NUE-20261223111751"}
+{"ts": "2026-12-23T12:43:17.158076-07:00", "book": "scalp", "symbol": "HNGE", "side": "buy", "qty": 65, "px": 131.49, "reason": "action/PRIME", "r": 0.0, "id": "scalp-HNGE-20261223124317"}
+{"ts": "2026-12-23T12:43:17.158076-07:00", "book": "scalp", "symbol": "VCEL", "side": "buy", "qty": 1, "px": 62.93, "reason": "action/PRIME", "r": 0.0, "id": "scalp-VCEL-20261223124317"}
+{"ts": "2026-12-23T13:45:34.726640-07:00", "book": "scalp", "symbol": "HNGE", "side": "sell", "qty": 65, "px": 131.33, "reason": "stop", "r": -1.0, "id": "scalp-HNGE-20261223124317"}
+{"ts": "2026-12-23T13:45:34.726640-07:00", "book": "scalp", "symbol": "VCEL", "side": "sell", "qty": 1, "px": 62.95, "reason": "stop", "r": 2.0, "id": "scalp-VCEL-20261223124317"}
+{"ts": "2026-12-23T23:43:44.998329-07:00", "book": "crypto", "symbol": "BTC", "side": "sell", "qty": 0.032926209732275113, "px": 47796.72, "reason": "+2R take half", "r": 2.03, "id": "crypto-BTC-20261223073413"}
