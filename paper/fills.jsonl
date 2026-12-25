@@ -588,3 +588,11 @@
 {"ts": "2026-12-23T13:45:34.726640-07:00", "book": "scalp", "symbol": "HNGE", "side": "sell", "qty": 65, "px": 131.33, "reason": "stop", "r": -1.0, "id": "scalp-HNGE-20261223124317"}
 {"ts": "2026-12-23T13:45:34.726640-07:00", "book": "scalp", "symbol": "VCEL", "side": "sell", "qty": 1, "px": 62.95, "reason": "stop", "r": 2.0, "id": "scalp-VCEL-20261223124317"}
 {"ts": "2026-12-23T23:43:44.998329-07:00", "book": "crypto", "symbol": "BTC", "side": "sell", "qty": 0.032926209732275113, "px": 47796.72, "reason": "+2R take half", "r": 2.03, "id": "crypto-BTC-20261223073413"}
+{"ts": "2026-12-24T10:16:01.908056-07:00", "book": "scalp", "symbol": "ZETA", "side": "buy", "qty": 229, "px": 37.51, "reason": "action/PRIME", "r": 0.0, "id": "scalp-ZETA-20261224101601"}
+{"ts": "2026-12-24T10:49:08.071973-07:00", "book": "scalp", "symbol": "ZETA", "side": "sell", "qty": 229, "px": 37.48, "reason": "stop", "r": -1.0, "id": "scalp-ZETA-20261224101601"}
+{"ts": "2026-12-24T10:49:08.071973-07:00", "book": "scalp", "symbol": "WMG", "side": "buy", "qty": 251, "px": 34.3, "reason": "action/PRIME", "r": 0.0, "id": "scalp-WMG-20261224104908"}
+{"ts": "2026-12-24T11:35:43.147694-07:00", "book": "crypto", "symbol": "BTC", "side": "sell", "qty": 0.032926209732275113, "px": 49184.3126, "reason": "stop", "r": 4.55, "id": "crypto-BTC-20261223073413"}
+{"ts": "2026-12-24T11:35:43.147694-07:00", "book": "crypto", "symbol": "WET", "side": "buy", "qty": 29339.013073, "px": 0.0362, "reason": "action/PRIME", "r": 0.0, "id": "crypto-WET-20261224113543"}
+{"ts": "2026-12-24T15:42:00.636341-07:00", "book": "scalp", "symbol": "WMG", "side": "sell", "qty": 125, "px": 34.43, "reason": "+2R take half", "r": 6.5, "id": "scalp-WMG-20261224104908"}
+{"ts": "2026-12-25T04:43:20.876391-07:00", "book": "crypto", "symbol": "ALGO", "side": "sell", "qty": 12261.483975, "px": 0.10773, "reason": "stop", "r": 0.0, "id": "crypto-ALGO-20261223021828"}
+{"ts": "2026-12-25T04:43:20.876391-07:00", "book": "crypto", "symbol": "VVV", "side": "buy", "qty": 43.9156, "px": 32.6987, "reason": "action/PRIME", "r": 0.0, "id": "crypto-VVV-20261225044320"}
