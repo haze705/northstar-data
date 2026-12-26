@@ -596,3 +596,8 @@
 {"ts": "2026-12-24T15:42:00.636341-07:00", "book": "scalp", "symbol": "WMG", "side": "sell", "qty": 125, "px": 34.43, "reason": "+2R take half", "r": 6.5, "id": "scalp-WMG-20261224104908"}
 {"ts": "2026-12-25T04:43:20.876391-07:00", "book": "crypto", "symbol": "ALGO", "side": "sell", "qty": 12261.483975, "px": 0.10773, "reason": "stop", "r": 0.0, "id": "crypto-ALGO-20261223021828"}
 {"ts": "2026-12-25T04:43:20.876391-07:00", "book": "crypto", "symbol": "VVV", "side": "buy", "qty": 43.9156, "px": 32.6987, "reason": "action/PRIME", "r": 0.0, "id": "crypto-VVV-20261225044320"}
+{"ts": "2026-12-25T07:14:02.298511-07:00", "book": "crypto", "symbol": "WET", "side": "sell", "qty": 14669.5065365, "px": 0.0394, "reason": "+2R take half", "r": 2.06, "id": "crypto-WET-20261224113543"}
+{"ts": "2026-12-25T08:13:03.465883-07:00", "book": "crypto", "symbol": "WET", "side": "sell", "qty": 14669.5065365, "px": 0.0379, "reason": "stop", "r": 1.09, "id": "crypto-WET-20261224113543"}
+{"ts": "2026-12-25T08:13:03.465883-07:00", "book": "crypto", "symbol": "ENA", "side": "buy", "qty": 24453.068605289165, "px": 0.12882, "reason": "action/PRIME", "r": 0.0, "id": "crypto-ENA-20261225081303"}
+{"ts": "2026-12-25T10:34:16.525641-07:00", "book": "crypto", "symbol": "ENA", "side": "sell", "qty": 24453.068605289165, "px": 0.126978, "reason": "stop", "r": -1.0, "id": "crypto-ENA-20261225081303"}
+{"ts": "2026-12-25T10:34:16.525641-07:00", "book": "crypto", "symbol": "AERO", "side": "buy", "qty": 4537.098099, "px": 0.405, "reason": "action/PRIME", "r": 0.0, "id": "crypto-AERO-20261225103416"}

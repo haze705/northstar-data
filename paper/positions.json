@@ -21,25 +21,6 @@
       "target": 34.42
     },
     {
-      "id": "crypto-WET-20261224113543",
-      "book": "crypto",
-      "symbol": "WET",
-      "venue": "USDC",
-      "fx": 1.0,
-      "openedAt": "2026-12-24T11:35:43.147694-07:00",
-      "entry": 0.0362,
-      "qty": 29339.013073,
-      "qty0": 29339.013073,
-      "stop": 0.0362,
-      "initStop": 0.034644,
-      "mark": 0.0388,
-      "rNow": 1.67,
-      "halfTaken": false,
-      "score": 11,
-      "why": "action/PRIME",
-      "target": 0.0393
-    },
-    {
       "id": "crypto-VVV-20261225044320",
       "book": "crypto",
       "symbol": "VVV",
@@ -51,13 +32,32 @@
       "qty0": 43.9156,
       "stop": 31.654085,
       "initStop": 31.654085,
-      "mark": 32.4323,
-      "rNow": -0.26,
+      "mark": 32.6001,
+      "rNow": -0.09,
       "halfTaken": false,
       "score": 11,
       "why": "action/PRIME",
       "target": 34.5274
+    },
+    {
+      "id": "crypto-AERO-20261225103416",
+      "book": "crypto",
+      "symbol": "AERO",
+      "venue": "USDC",
+      "fx": 1.0,
+      "openedAt": "2026-12-25T10:34:16.525641-07:00",
+      "entry": 0.405,
+      "qty": 4537.098099,
+      "qty0": 4537.098099,
+      "stop": 0.405,
+      "initStop": 0.395019,
+      "mark": 0.41311,
+      "rNow": 0.81,
+      "halfTaken": false,
+      "score": 11,
+      "why": "action/PRIME",
+      "target": 0.4322
     }
   ],
-  "updatedAt": "2026-12-25T06:28:22.345512-07:00"
+  "updatedAt": "2026-12-26T06:34:52.172398-07:00"
 }
