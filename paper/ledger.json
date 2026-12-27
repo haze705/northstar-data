@@ -42,33 +42,25 @@
     "crypto": {
       "currency": "USDC",
       "capital": 5000.0,
-      "cash": 1267.48,
-      "equity": 4573.45,
+      "cash": 0.0,
+      "equity": 4547.89,
       "realized": -459.03,
-      "unrealized": 32.47,
+      "unrealized": 6.9,
       "status": "active",
       "killSwitch": false,
       "rLog": [
         {
-          "ts": "2026-12-25T07:14:02.298511-07:00",
-          "r": 1.0282776349614366
-        },
-        {
-          "ts": "2026-12-25T08:13:03.465883-07:00",
-          "r": 0.5462724935732641
-        },
-        {
-          "ts": "2026-12-25T10:34:16.525641-07:00",
-          "r": -1.0
+          "ts": "2026-12-26T20:46:37.524523-07:00",
+          "r": 0.0
         }
       ],
       "source": {
         "path": "/workspace/northstar-data/data/crypto-data.js",
-        "asOf": "2026-12-26 13:25 UTC / 06:25 Whitehorse",
+        "asOf": "2026-12-27 13:29 UTC / 06:29 Whitehorse",
         "gate": "OPEN"
       },
-      "windowR": 0.57
+      "windowR": 0.0
     }
   },
-  "updatedAt": "2026-12-26T06:34:52.172398-07:00"
+  "updatedAt": "2026-12-27T06:30:31.484875-07:00"
 }
