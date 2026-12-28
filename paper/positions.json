@@ -32,32 +32,13 @@
       "qty0": 43.9156,
       "stop": 31.654085,
       "initStop": 31.654085,
-      "mark": 32.037,
-      "rNow": -0.63,
+      "mark": 32.4893,
+      "rNow": -0.2,
       "halfTaken": false,
       "score": 11,
       "why": "action/PRIME",
       "target": 34.5274
-    },
-    {
-      "id": "crypto-BTC-20261226204637",
-      "book": "crypto",
-      "symbol": "BTC",
-      "venue": "USDC",
-      "fx": 1.0,
-      "openedAt": "2026-12-26T20:46:37.524523-07:00",
-      "entry": 49231.67,
-      "qty": 0.06306925460978675,
-      "qty0": 0.06306925460978675,
-      "stop": 49231.67,
-      "initStop": 48684.138439,
-      "mark": 49801.83,
-      "rNow": 1.04,
-      "halfTaken": false,
-      "score": 11,
-      "why": "action/PRIME",
-      "target": 50681.33
     }
   ],
-  "updatedAt": "2026-12-27T06:30:31.484875-07:00"
+  "updatedAt": "2026-12-28T06:27:13.856637-07:00"
 }

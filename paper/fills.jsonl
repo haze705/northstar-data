@@ -603,3 +603,6 @@
 {"ts": "2026-12-25T10:34:16.525641-07:00", "book": "crypto", "symbol": "AERO", "side": "buy", "qty": 4537.098099, "px": 0.405, "reason": "action/PRIME", "r": 0.0, "id": "crypto-AERO-20261225103416"}
 {"ts": "2026-12-26T20:46:37.524523-07:00", "book": "crypto", "symbol": "AERO", "side": "sell", "qty": 4537.098099, "px": 0.405, "reason": "stop", "r": 0.0, "id": "crypto-AERO-20261225103416"}
 {"ts": "2026-12-26T20:46:37.524523-07:00", "book": "crypto", "symbol": "BTC", "side": "buy", "qty": 0.06306925460978675, "px": 49231.67, "reason": "action/PRIME", "r": 0.0, "id": "crypto-BTC-20261226204637"}
+{"ts": "2026-12-27T16:39:37.090837-07:00", "book": "crypto", "symbol": "BTC", "side": "sell", "qty": 0.06306925460978675, "px": 49231.67, "reason": "stop", "r": 0.0, "id": "crypto-BTC-20261226204637"}
+{"ts": "2026-12-27T17:11:01.582804-07:00", "book": "crypto", "symbol": "BTC", "side": "buy", "qty": 0.06306174201512425, "px": 49237.46, "reason": "action/PRIME", "r": 0.0, "id": "crypto-BTC-20261227171101"}
+{"ts": "2026-12-27T19:42:15.860458-07:00", "book": "crypto", "symbol": "BTC", "side": "sell", "qty": 0.06306174201512425, "px": 48792.22, "reason": "stop", "r": -1.0, "id": "crypto-BTC-20261227171101"}
