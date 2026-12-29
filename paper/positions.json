@@ -2,25 +2,6 @@
   "schema": 1,
   "positions": [
     {
-      "id": "scalp-WMG-20261224104908",
-      "book": "scalp",
-      "symbol": "WMG",
-      "venue": "USD",
-      "fx": 1.37,
-      "openedAt": "2026-12-24T10:49:08.071973-07:00",
-      "entry": 34.3,
-      "qty": 126,
-      "qty0": 251,
-      "stop": 34.41,
-      "initStop": 34.28,
-      "mark": 34.43,
-      "rNow": 6.5,
-      "halfTaken": true,
-      "score": 98.9,
-      "why": "action/PRIME",
-      "target": 34.42
-    },
-    {
       "id": "crypto-VVV-20261225044320",
       "book": "crypto",
       "symbol": "VVV",
@@ -28,17 +9,36 @@
       "fx": 1.0,
       "openedAt": "2026-12-25T04:43:20.876391-07:00",
       "entry": 32.6987,
-      "qty": 43.9156,
+      "qty": 21.9578,
       "qty0": 43.9156,
-      "stop": 31.654085,
+      "stop": 37.7709,
       "initStop": 31.654085,
-      "mark": 32.4893,
-      "rNow": -0.2,
-      "halfTaken": false,
+      "mark": 38.795,
+      "rNow": 5.84,
+      "halfTaken": true,
       "score": 11,
       "why": "action/PRIME",
       "target": 34.5274
+    },
+    {
+      "id": "crypto-OCEAN-20261228164114",
+      "book": "crypto",
+      "symbol": "OCEAN",
+      "venue": "USDC",
+      "fx": 1.0,
+      "openedAt": "2026-12-28T16:41:14.746916-07:00",
+      "entry": 0.12,
+      "qty": 24635.582991,
+      "qty0": 24635.582991,
+      "stop": 0.12,
+      "initStop": 0.118112,
+      "mark": 0.1203,
+      "rNow": 0.16,
+      "halfTaken": false,
+      "score": 11,
+      "why": "action/PRIME",
+      "target": 0.1232
     }
   ],
-  "updatedAt": "2026-12-28T06:27:13.856637-07:00"
+  "updatedAt": "2026-12-29T06:28:42.002101-07:00"
 }
