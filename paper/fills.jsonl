@@ -621,3 +621,21 @@
 {"ts": "2026-12-28T13:13:21.952109-07:00", "book": "scalp", "symbol": "ZIM", "side": "sell", "qty": 129, "px": 33.6, "reason": "stop", "r": 3.5, "id": "scalp-ZIM-20261228114617"}
 {"ts": "2026-12-28T13:13:21.952109-07:00", "book": "scalp", "symbol": "PANW", "side": "sell", "qty": 4, "px": 500.28, "reason": "stop", "r": 77.0, "id": "scalp-PANW-20261228121610"}
 {"ts": "2026-12-28T16:41:14.746916-07:00", "book": "crypto", "symbol": "OCEAN", "side": "buy", "qty": 24635.582991, "px": 0.12, "reason": "action/PRIME", "r": 0.0, "id": "crypto-OCEAN-20261228164114"}
+{"ts": "2026-12-29T08:42:20.788741-07:00", "book": "crypto", "symbol": "VVV", "side": "sell", "qty": 21.9578, "px": 37.7709, "reason": "stop", "r": 4.86, "id": "crypto-VVV-20261225044320"}
+{"ts": "2026-12-29T09:05:05.974512-07:00", "book": "crypto", "symbol": "OCEAN", "side": "sell", "qty": 24635.582991, "px": 0.12, "reason": "stop", "r": 0.0, "id": "crypto-OCEAN-20261228164114"}
+{"ts": "2026-12-29T10:11:02.840129-07:00", "book": "scalp", "symbol": "MA", "side": "buy", "qty": 12, "px": 683.44, "reason": "action/PRIME", "r": 0.0, "id": "scalp-MA-20261229101102"}
+{"ts": "2026-12-29T10:11:02.840129-07:00", "book": "scalp", "symbol": "ABBV", "side": "buy", "qty": 1, "px": 294.01, "reason": "action/PRIME", "r": 0.0, "id": "scalp-ABBV-20261229101102"}
+{"ts": "2026-12-29T10:44:23.868994-07:00", "book": "scalp", "symbol": "MA", "side": "sell", "qty": 12, "px": 683.29, "reason": "stop", "r": -1.0, "id": "scalp-MA-20261229101102"}
+{"ts": "2026-12-29T10:44:23.868994-07:00", "book": "scalp", "symbol": "SBUX", "side": "buy", "qty": 77, "px": 108.06, "reason": "action/PRIME", "r": 0.0, "id": "scalp-SBUX-20261229104423"}
+{"ts": "2026-12-29T11:13:44.503280-07:00", "book": "scalp", "symbol": "ABBV", "side": "sell", "qty": 1, "px": 294.24, "reason": "stop", "r": 2.88, "id": "scalp-ABBV-20261229101102"}
+{"ts": "2026-12-29T11:13:44.503280-07:00", "book": "scalp", "symbol": "SBUX", "side": "sell", "qty": 77, "px": 107.99, "reason": "stop", "r": -1.0, "id": "scalp-SBUX-20261229104423"}
+{"ts": "2026-12-29T11:13:44.503280-07:00", "book": "scalp", "symbol": "REGN", "side": "buy", "qty": 8, "px": 1047.91, "reason": "action/PRIME", "r": 0.0, "id": "scalp-REGN-20261229111344"}
+{"ts": "2026-12-29T11:13:44.503280-07:00", "book": "scalp", "symbol": "TENB", "side": "buy", "qty": 4, "px": 59.07, "reason": "action/PRIME", "r": 0.0, "id": "scalp-TENB-20261229111344"}
+{"ts": "2026-12-29T11:42:54.629720-07:00", "book": "scalp", "symbol": "REGN", "side": "sell", "qty": 4, "px": 1050.35, "reason": "+2R take half", "r": 9.04, "id": "scalp-REGN-20261229111344"}
+{"ts": "2026-12-29T11:42:54.629720-07:00", "book": "scalp", "symbol": "TENB", "side": "sell", "qty": 2, "px": 59.64, "reason": "+2R take half", "r": 7.13, "id": "scalp-TENB-20261229111344"}
+{"ts": "2026-12-29T12:41:06.373653-07:00", "book": "scalp", "symbol": "TENB", "side": "sell", "qty": 2, "px": 59.56, "reason": "stop", "r": 6.13, "id": "scalp-TENB-20261229111344"}
+{"ts": "2026-12-29T12:41:06.373653-07:00", "book": "scalp", "symbol": "MRNA", "side": "buy", "qty": 17, "px": 250.41, "reason": "action/PRIME", "r": 0.0, "id": "scalp-MRNA-20261229124106"}
+{"ts": "2026-12-29T12:47:33.408938-07:00", "book": "scalp", "symbol": "MRNA", "side": "sell", "qty": 17, "px": 249.99, "reason": "stop", "r": -1.0, "id": "scalp-MRNA-20261229124106"}
+{"ts": "2026-12-29T13:42:29.431568-07:00", "book": "scalp", "symbol": "REGN", "side": "sell", "qty": 4, "px": 1053.5, "reason": "stop", "r": 20.7, "id": "scalp-REGN-20261229111344"}
+{"ts": "2026-12-29T22:46:50.755215-07:00", "book": "crypto", "symbol": "VVV", "side": "buy", "qty": 38.719444, "px": 36.2891, "reason": "action/PRIME", "r": 0.0, "id": "crypto-VVV-20261229224650"}
+{"ts": "2026-12-29T22:46:50.755215-07:00", "book": "crypto", "symbol": "UNI", "side": "buy", "qty": 389.636836, "px": 4.5944, "reason": "action/PRIME", "r": 0.0, "id": "crypto-UNI-20261229224650"}
