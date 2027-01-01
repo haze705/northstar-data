@@ -651,3 +651,16 @@
 {"ts": "2026-12-30T12:43:03.173720-07:00", "book": "scalp", "symbol": "SLAB", "side": "buy", "qty": 28, "px": 223.09, "reason": "action/PRIME", "r": 0.0, "id": "scalp-SLAB-20261230124303"}
 {"ts": "2026-12-30T13:41:52.991980-07:00", "book": "scalp", "symbol": "BJRI", "side": "sell", "qty": 33, "px": 68.66, "reason": "stop", "r": 1.38, "id": "scalp-BJRI-20261230114720"}
 {"ts": "2026-12-30T15:15:13.247506-07:00", "book": "crypto", "symbol": "UNI", "side": "sell", "qty": 194.818418, "px": 4.8622, "reason": "+2R take half", "r": 2.23, "id": "crypto-UNI-20261229224650"}
+{"ts": "2026-12-31T08:13:26.545648-07:00", "book": "crypto", "symbol": "VVV", "side": "sell", "qty": 38.719444, "px": 35.07986, "reason": "stop", "r": -1.0, "id": "crypto-VVV-20261229224650"}
+{"ts": "2026-12-31T08:13:26.545648-07:00", "book": "crypto", "symbol": "PENGU", "side": "buy", "qty": 383554.956555, "px": 0.003574, "reason": "action/PRIME", "r": 0.0, "id": "crypto-PENGU-20261231081326"}
+{"ts": "2026-12-31T09:14:06.927441-07:00", "book": "crypto", "symbol": "UNI", "side": "sell", "qty": 194.818418, "px": 4.9112, "reason": "stop", "r": 2.64, "id": "crypto-UNI-20261229224650"}
+{"ts": "2026-12-31T09:14:06.927441-07:00", "book": "crypto", "symbol": "ETH", "side": "buy", "qty": 2.064238, "px": 1606.34, "reason": "action/PRIME", "r": 0.0, "id": "crypto-ETH-20261231091406"}
+{"ts": "2026-12-31T09:19:44.023177-07:00", "book": "scalp", "symbol": "SLAB", "side": "sell", "qty": 28, "px": 223.09, "reason": "stop", "r": 0.0, "id": "scalp-SLAB-20261230124303"}
+{"ts": "2026-12-31T10:12:06.540806-07:00", "book": "scalp", "symbol": "HQY", "side": "buy", "qty": 85, "px": 102.14, "reason": "action/PRIME", "r": 0.0, "id": "scalp-HQY-20261231101206"}
+{"ts": "2026-12-31T10:12:06.540806-07:00", "book": "scalp", "symbol": "REPL", "side": "buy", "qty": 1, "px": 23.09, "reason": "action/PRIME", "r": 0.0, "id": "scalp-REPL-20261231101206"}
+{"ts": "2026-12-31T10:48:50.567385-07:00", "book": "scalp", "symbol": "HQY", "side": "sell", "qty": 85, "px": 102.13, "reason": "stop", "r": -1.0, "id": "scalp-HQY-20261231101206"}
+{"ts": "2026-12-31T10:48:50.567385-07:00", "book": "scalp", "symbol": "REPL", "side": "sell", "qty": 1, "px": 23.07, "reason": "stop", "r": -1.0, "id": "scalp-REPL-20261231101206"}
+{"ts": "2026-12-31T11:08:36.231213-07:00", "book": "scalp", "symbol": "HQY", "side": "buy", "qty": 85, "px": 102.09, "reason": "action/PRIME", "r": 0.0, "id": "scalp-HQY-20261231110836"}
+{"ts": "2026-12-31T11:08:36.231213-07:00", "book": "crypto", "symbol": "ETH", "side": "sell", "qty": 2.064238, "px": 1583.33302, "reason": "stop", "r": -1.0, "id": "crypto-ETH-20261231091406"}
+{"ts": "2026-12-31T11:35:37.106789-07:00", "book": "scalp", "symbol": "HQY", "side": "sell", "qty": 85, "px": 102.01, "reason": "stop", "r": -1.0, "id": "scalp-HQY-20261231110836"}
+{"ts": "2026-12-31T14:41:26.225748-07:00", "book": "crypto", "symbol": "UNI", "side": "buy", "qty": 591.754212, "px": 4.8104, "reason": "action/PRIME", "r": 0.0, "id": "crypto-UNI-20261231144126"}
