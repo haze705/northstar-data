@@ -664,3 +664,5 @@
 {"ts": "2026-12-31T11:08:36.231213-07:00", "book": "crypto", "symbol": "ETH", "side": "sell", "qty": 2.064238, "px": 1583.33302, "reason": "stop", "r": -1.0, "id": "crypto-ETH-20261231091406"}
 {"ts": "2026-12-31T11:35:37.106789-07:00", "book": "scalp", "symbol": "HQY", "side": "sell", "qty": 85, "px": 102.01, "reason": "stop", "r": -1.0, "id": "scalp-HQY-20261231110836"}
 {"ts": "2026-12-31T14:41:26.225748-07:00", "book": "crypto", "symbol": "UNI", "side": "buy", "qty": 591.754212, "px": 4.8104, "reason": "action/PRIME", "r": 0.0, "id": "crypto-UNI-20261231144126"}
+{"ts": "2027-01-01T13:42:37.685129-07:00", "book": "crypto", "symbol": "UNI", "side": "sell", "qty": 591.754212, "px": 4.8104, "reason": "stop", "r": 0.0, "id": "crypto-UNI-20261231144126"}
+{"ts": "2027-01-01T14:44:27.717851-07:00", "book": "crypto", "symbol": "PENGU", "side": "sell", "qty": 383554.956555, "px": 0.003574, "reason": "stop", "r": 0.0, "id": "crypto-PENGU-20261231081326"}
